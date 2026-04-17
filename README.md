@@ -1,0 +1,2 @@
+# StardewValleyorSMAPI
+该脚本可以让你在启动星露谷时选择启动原版还是SMAPI
